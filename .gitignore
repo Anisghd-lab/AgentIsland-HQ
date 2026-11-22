@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.tmp/
+.DS_Store
+
+# Android build artifacts
+android/app/build/
+android/.gradle/
+android/build/
+android/local.properties
+android/captures/
+.gradle/
+build/
+*.apk
